@@ -8,7 +8,7 @@ Crewmates scan each other's skin. An AI model maps every mole and spot into a pe
 - **Tasks (claim before you start):** [`docs/TASKS.md`](docs/TASKS.md)
 - **PRD (source of truth):** [`docs/PRD.md`](docs/PRD.md)
 - **Submission guide + live draft:** [`docs/SUBMISSION.md`](docs/SUBMISSION.md)
-- **Working with Claude Code here:** [`CLAUDE.md`](CLAUDE.md)
+- **Working with coding agents here:** [`AGENTS.md`](AGENTS.md) (Claude Code reads it through `CLAUDE.md`)
 - **Past-winner research:** [`docs/research/PAST-WINNERS.md`](docs/research/PAST-WINNERS.md)
 - **Early concept:** [`docs/CONCEPT.md`](docs/CONCEPT.md)
 - **Original brainstorm:** [`brainstorm.md`](brainstorm.md)
@@ -45,7 +45,8 @@ docs/DEMO-PLAN.md    7-slide demo plan (edit freely)
 docs/research/       past-winner research
 docs/CONCEPT.md      early concept (history)
 brainstorm.md        team brainstorm + vote (history)
-CLAUDE.md            instructions every teammate's Claude Code reads
+AGENTS.md            instructions every teammate's coding agent reads
+CLAUDE.md            imports AGENTS.md for Claude Code
 .claude/             shared Claude Code settings + /update-submission skill
 ```
 

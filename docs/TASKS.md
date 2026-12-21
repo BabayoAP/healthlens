@@ -46,7 +46,7 @@ _(name · task · started)_
 - [x] Environment switch: station / spacecraft / Moon / Mars (`data.environment`, details in `lib/environment.ts`). Changes body-mass method, shelter step, comm advice. BabayoAP
 - [x] **Real skin analysis** (Dawson Phan): Free OpenRouter vision model (Nemotron 3.5 Super VL → Gemma 4 → `openrouter/free`) returns spots as structured JSON; matching to the previous scan (new/changed/stable, same ID over time) is in code, and so is OK/Watch/Act; OpenRouter key entered on the Skin screen, stored in the browser only; simulated fallback when offline/no key. Live call not yet tested with a real key. PRD §5.1 · `d11874a`
 - [x] Check-in screen (`pages/CheckIn.tsx`): vitals, body mass, sleep, mood/stress/fatigue; "Simulate reading" button; typo checks; shows what each saved value means. BabayoAP
-- [x] **Foundation is in: build on it** (see "How to build on the data layer" in CLAUDE.md). BabayoAP:
+- [x] **Foundation is in: build on it** (see "How to build on the data layer" in AGENTS.md). BabayoAP:
   - Input source layer + `<SourceTag>` (every value says manual / device / self-report / measured-in-app / simulated / estimated)
   - Local data store `lib/store.ts` (`useData`, `addReading`, `addSkinScan`) + demo-mode toggle
   - Indicator registry `lib/indicators.ts` (10 indicators with cadence + thresholds)
