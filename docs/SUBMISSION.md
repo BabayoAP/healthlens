@@ -1,6 +1,6 @@
 # Submission Guide + Live Draft
 
-How to write our Space Apps team page, and the current draft. **Keep the draft current as we build** (see CLAUDE.md). The Project tab is what judges score, so most of this file is about it.
+How to write our Space Apps team page, and the current draft. **Keep the draft current as we build** (see AGENTS.md). The Project tab is what judges score, so most of this file is about it.
 
 > **Deadline:** click **Submit for Judging** before **Sun Nov 15, 2026, 11:59 p.m. PT**. Late = not judged. Save often on the site ("Save Progress"); turn the edit **Lock** on while editing so teammates don't overwrite you.
 
